@@ -1,0 +1,8 @@
+string block_id
+string destination
+int32 duration_sec
+---
+bool success
+string message
+---
+float32 progress
